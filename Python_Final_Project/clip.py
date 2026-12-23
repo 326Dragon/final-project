@@ -72,7 +72,7 @@ class CLIP:
             losses.append(sum(row_losses) / len(row_losses))
 
         # Step 9: Average the two directions and return a Python scalar. [TODO-09]
-            return float(sum(losses) / len(losses))
+        return float(sum(losses) / len(losses))
 
     def rank(self, scores):
         """Provided: Rank candidates using Python's stable basic list sorting."""

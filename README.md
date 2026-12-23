@@ -127,7 +127,7 @@ python Python_Final_Project/test.py --interactive
 | --- | --- |
 | 三个补全源码的语法检查 | 通过 |
 | 图像和文本特征 | 通过教师 FP32 参考比对 |
-| 对称 CLIP 损失 | `1.2266243220615988e-05`，通过有限值和非负性检查 |
+| 对称 CLIP 损失 | `1.2921942248535493e-05`，修正后通过原测试及独立双向损失检查 |
 | 文字找图精选用例 | 5/5 通过 |
 | 图片找文本精选用例 | 5/5 通过 |
 | 自由文字查询 | `a panda relaxing` 返回成都熊猫图片 |
@@ -141,9 +141,14 @@ python Python_Final_Project/test.py --interactive
 
 > In Chengdu, Finding Peace in Parks and Heat in Cuisine
 
+初次运行记录中的损失为 `1.2266243220615988e-05`。复核发现 TODO-09 最后的返回语句位于方向循环内部，只计算了一个方向。现已将该返回语句移出循环，修正后的结果见下列新日志。原日志作为真实调试记录保留，不覆盖为“修正后结果”。
+
 本次运行证据：
 
-- `logs/test_check.log`
+- `logs/test_check_after_fix.log`（修正后的原测试输出）
+- `logs/metrics_after_fix.json`（修正后特征误差与损失）
+- `logs/loss_symmetry_check.json`（独立非对称样本检查）
+- `logs/test_check.log`（修正前原始记录）
 - `logs/text_query.log`
 - `logs/image_query.log`
 - `logs/text_query/text/results.json`

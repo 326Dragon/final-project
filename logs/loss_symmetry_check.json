@@ -1,0 +1,9 @@
+{
+  "input_note": "Two normalized 2D vector pairs with asymmetric similarity matrix; test data only, not model architecture.",
+  "image_to_text_oracle": 0.44205796210998494,
+  "text_to_image_oracle": 0.4557002811331058,
+  "symmetric_oracle": 0.44887912162154536,
+  "published_before_fix": 0.4420579332468899,
+  "current_local": 0.4488791073581739,
+  "current_matches_symmetric_oracle": true
+}

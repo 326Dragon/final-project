@@ -1,0 +1,15 @@
+{
+  "date_local": "2026-12-23",
+  "timezone": "Asia/Shanghai",
+  "python": "3.15.0",
+  "numpy": "2.5.5",
+  "pillow": "13.0.0",
+  "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+  "tokens_exact_match": true,
+  "image_max_abs_error": 2.7567148208618164e-07,
+  "text_max_abs_error": 1.9371509552001953e-07,
+  "symmetric_clip_loss": 1.2921942248535493e-05,
+  "curated_cases_passed": 10,
+  "candidate_count": 10,
+  "note": "Original unmodified Test.run assertions passed. Ten curated cases are not a dataset accuracy estimate."
+}
